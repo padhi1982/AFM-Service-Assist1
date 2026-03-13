@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { ShieldCheck, Send, CheckCircle2, ChevronRight, Download, AlertCircle, Bot } from 'lucide-react';
 import { cn } from '../utils/cn';
 import { Message, Action } from '../types';

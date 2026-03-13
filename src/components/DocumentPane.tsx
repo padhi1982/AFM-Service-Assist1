@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState, createContext, useContext, forwardRef } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Cloud, FileText, ShieldAlert } from 'lucide-react';
 import { cn } from '../utils/cn';
 import { DocType, AEMHeadlessResponse } from '../types';
